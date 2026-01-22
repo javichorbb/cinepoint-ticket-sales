@@ -96,8 +96,8 @@ Sistema web completo de gestión y venta de entradas de cine desarrollado con PH
    - Iniciar MySQL
 
 6. **Acceder al sistema**
-   - **Sitio público**: http://localhost/cine_web/
-   - **Panel admin**: http://localhost/cine_web/admin/
+   - **Sitio público**: http://localhost/cinepoint-ticket-sales/
+   - **Panel admin**: http://localhost/cinepoint-ticket-sales/admin/
 
 ## Despliegue en Hosting
 
