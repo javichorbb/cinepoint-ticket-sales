@@ -1,4 +1,4 @@
-# 🎬 CinePoint - Sistema de Reserva de Entradas de Cine
+# Cinepoint - Sistema Web de Venta de Entradas de Cine
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
@@ -6,72 +6,52 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 📋 Descripción
+## Descripción
 
-**CinePoint** es un sistema web completo de gestión y reserva de entradas de cine desarrollado con PHP, HTML, CSS y JavaScript. El proyecto permite a los usuarios explorar películas en cartelera, comprar boletos, gestionar su carrito de compras y generar comprobantes en PDF. Además, cuenta con un panel administrativo robusto para la gestión de películas, cines y usuarios.
+Sistema web completo de gestión y venta de entradas de cine desarrollado con PHP, HTML, CSS y JavaScript. Incluye catálogo de películas con filtros avanzados, carrito de compras con control de stock en tiempo real, generación de comprobantes PDF y panel administrativo para la gestión completa del sistema.
 
-## ✨ Características Principales
-
-### Para Usuarios 👤
-- 🎥 **Catálogo de Películas**: Visualización de películas en cartelera con detalles completos
-- 🔍 **Filtros Avanzados**: Búsqueda por género, precio y disponibilidad
-- 🛒 **Carrito de Compras**: Sistema de compra con gestión de cantidades y stock en tiempo real
-- 📄 **Generación de PDF**: Comprobantes de compra descargables
-- 👨‍💼 **Perfil de Usuario**: Gestión de datos personales
-- 🎞️ **Trailers Integrados**: Visualización de trailers de YouTube
-- 🏢 **Ubicación de Cines**: Listado de cines disponibles con información detallada
-- 🎨 **Carrusel Dinámico**: Banner rotativo con películas destacadas
-
-### Para Administradores 🔐
-- 📊 **Dashboard Administrativo**: Panel de control con estadísticas
-- ➕ **Gestión de Películas**: Crear, editar y eliminar películas
-- 🏪 **Gestión de Cines**: Administración de salas y ubicaciones
-- 📈 **Control de Stock**: Monitoreo de disponibilidad de entradas
-- 👥 **Gestión de Usuarios**: Administración de cuentas de usuarios
-- 🔒 **Sistema de Autenticación**: Login seguro para administradores
-
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **Backend**: PHP 8.2+
 - **Base de Datos**: MySQL/MariaDB
-- **Frontend**: HTML5, CSS3, JavaScript vanilla
+- **Frontend**: HTML5, CSS3, JavaScript
 - **Servidor Web**: Apache (XAMPP)
-- **Generación de PDF**: Librería PHP para PDFs
+- **Generación de PDF**: Librería PHP
 - **Iconos**: Boxicons 2.1.4
 
-## 📁 Estructura del Proyecto
+## Características Principales
 
-```
-cine_web/
-├── admin/                  # Panel administrativo
-│   ├── peliculas/         # Gestión de películas
-│   ├── cines/             # Gestión de cines
-│   ├── css/               # Estilos del admin
-│   ├── js/                # Scripts del admin
-│   ├── dashboard.php      # Dashboard principal
-│   ├── login.php          # Login administrativo
-│   └── profile.php        # Perfil del administrador
-├── config/                # Configuración
-│   └── conexion.php       # Conexión a la base de datos
-├── css/                   # Estilos del sitio público
-├── js/                    # Scripts del sitio público
-├── img/                   # Imágenes del proyecto
-├── index.php              # Página principal
-├── peliculas.php          # Catálogo de películas
-├── detalles.php           # Detalles de película
-├── carrito.php            # Carrito de compras
-├── checkout.php           # Proceso de pago
-├── cines.php              # Listado de cines
-├── login.php              # Login de usuarios
-├── profile.php            # Perfil de usuario
-├── generar_pdf.php        # Generación de comprobantes
-├── agregar_carrito.php    # API para agregar al carrito
-├── navbar.php             # Barra de navegación
-├── footer.php             # Pie de página
-└── cine_web.sql          # Script de la base de datos
-```
+### Para Usuarios
+- Catálogo de películas con información detallada
+- Filtros por género, precio y disponibilidad
+- Carrito de compras con gestión de stock en tiempo real
+- Generación de comprobantes PDF descargables
+- Gestión de perfil personal
+- Visualización de trailers de YouTube
+- Listado de cines con ubicaciones y horarios
+- Carrusel dinámico con películas destacadas
 
-## 🚀 Instalación
+### Para Administradores
+- Dashboard con estadísticas del sistema
+- CRUD completo de películas y cines
+- Control de stock e inventario
+- Subida de imágenes y contenido multimedia
+- Integración con APIs externas (YouTube, TMDB)
+
+## Estructura de la Base de Datos
+
+### MySQL: `cine_web`
+- **peliculas**: Catálogo de películas en cartelera con información detallada
+- **cines**: Información de salas de cine y ubicaciones
+- **usuarios**: Datos de clientes registrados
+- **admins**: Credenciales de administradores del sistema
+
+## Roles de Usuario
+
+- **Usuario**: Navegar catálogo de películas, agregar al carrito, realizar compras, generar comprobantes PDF
+- **Administrador**: Acceso completo al panel administrativo, gestión CRUD de películas y cines, control de stock
+
+## Instalación
 
 ### Requisitos Previos
 
@@ -84,7 +64,7 @@ cine_web/
 
 1. **Clonar el repositorio**
    ```bash
-   git clone https://github.com/tu-usuario/cinepoint.git
+   git clone https://github.com/javichorbb/cinepoint-ticket-sales.git
    ```
 
 2. **Mover el proyecto a la carpeta de XAMPP**
@@ -119,85 +99,67 @@ cine_web/
    - **Sitio público**: http://localhost/cine_web/
    - **Panel admin**: http://localhost/cine_web/admin/
 
-## 👨‍💻 Credenciales de Prueba
+## Despliegue en Hosting
 
-### Usuario Regular
-- **Email**: user@email.com
-- **Contraseña**: 12345
+Si deseas usar este proyecto en un hosting web en lugar de localhost:
 
-### Administrador
-- **Email**: admin@email.com
-- **Contraseña**: 12345
+1. **Subir archivos**: Sube todos los archivos del proyecto a tu hosting (generalmente a `public_html`)
+2. **Crear base de datos**: Crea una base de datos MySQL en tu panel de hosting (cPanel, Plesk, etc.)
+3. **Importar datos**: Importa el archivo `cine_web.sql` a través de phpMyAdmin de tu hosting
+4. **Configurar conexión**: Edita `config/conexion.php` con las credenciales de tu hosting:
+   ```php
+   $host = 'tudominio.com';
+   $dbname = 'cine_web';
+   $username = 'tu_usuario_de_MySQL';
+   $password = 'tu_contraseña_de_MySQL';
+   ```
+5. **Acceder**: Visita tu dominio (ejemplo: `https://tudominio.com`)
 
-> ⚠️ **IMPORTANTE**: Cambiar estas credenciales en producción por seguridad.
+> **Nota**: Asegúrate de que tu hosting tenga PHP 8.2+ y MySQL/MariaDB 10.4+ instalados.
 
-## 🗄️ Estructura de la Base de Datos
+## Credenciales de Prueba
 
-El sistema utiliza 4 tablas principales:
+**Usuario**
+- Email: `user@email.com`
+- Contraseña: `12345`
 
-### `peliculas`
-Almacena información de las películas en cartelera
-- id, titulo, descripcion, imagen, genero, duracion
-- precio, stock, trailer, carrusel, creado
+**Administrador**
+- Email: `admin@email.com`
+- Contraseña: `12345`
 
-### `cines`
-Información de las salas de cine
-- id, nombre, direccion, imagen, ciudad
-- telefono, horario_atencion, creado
+## Estructura del Proyecto
 
-### `usuarios`
-Datos de los usuarios del sistema
-- id, nombre, apellidos, email, password
+```
+cine_web/
+├── admin/                 # Panel administrativo
+│   ├── peliculas/         # Gestión de películas
+│   ├── cines/             # Gestión de cines
+│   ├── css/               # Estilos del admin
+│   ├── js/                # Scripts del admin
+│   ├── dashboard.php      # Dashboard principal
+│   ├── login.php          # Login administrativo
+│   └── profile.php        # Perfil del administrador
+├── config/                # Configuración
+│   └── conexion.php       # Conexión a la base de datos
+├── css/                   # Estilos del sitio público
+├── js/                    # Scripts del sitio público
+├── img/                   # Imágenes del proyecto
+├── index.php              # Página principal
+├── peliculas.php          # Catálogo de películas
+├── detalles.php           # Detalles de película
+├── carrito.php            # Carrito de compras
+├── checkout.php           # Proceso de pago
+├── cines.php              # Listado de cines
+├── login.php              # Login de usuarios
+├── profile.php            # Perfil de usuario
+├── generar_pdf.php        # Generación de comprobantes
+├── agregar_carrito.php    # API para agregar al carrito
+├── navbar.php             # Barra de navegación
+├── footer.php             # Pie de página
+└── cine_web.sql           # Script de la base de datos
+```
 
-### `admins`
-Credenciales de administradores
-- id, name, email, password, creado
-
-## 📸 Capturas de Pantalla
-
-### Página Principal
-Carrusel dinámico con películas destacadas y últimos estrenos
-
-### Catálogo de Películas
-Sistema de filtros por género y precio con información detallada
-
-### Panel Administrativo
-Dashboard con gestión completa de películas, cines y usuarios
-
-## 🎯 Funcionalidades Destacadas
-
-### Sistema de Carrito
-- Agregar/eliminar películas
-- Control de stock en tiempo real
-- Validación de disponibilidad
-- Cálculo automático de totales
-
-### Generación de PDF
-- Comprobantes de compra profesionales
-- Información detallada de la transacción
-- Descarga automática
-
-### Panel Administrativo
-- CRUD completo de películas
-- Gestión de cines y ubicaciones
-- Subida de imágenes
-- Integración con trailers de YouTube
-
-### Experiencia de Usuario
-- Diseño responsivo
-- Modales de confirmación
-- Navegación intuitiva
-- Carrusel automático de imágenes
-
-## 🔒 Seguridad
-
-- Validación de sesiones
-- Protección contra inyección SQL con PDO
-- Escapado de HTML con `htmlspecialchars()`
-- Control de acceso al panel administrativo
-- Validación de formularios
-
-## 🌐 Navegación del Sitio
+## Navegación del Sitio
 
 - **/** - Página principal con películas destacadas
 - **/peliculas.php** - Catálogo completo con filtros
@@ -207,47 +169,3 @@ Dashboard con gestión completa de películas, cines y usuarios
 - **/checkout.php** - Proceso de pago
 - **/login.php** - Inicio de sesión de usuarios
 - **/admin/** - Panel administrativo
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Por favor:
-
-1. Fork del proyecto
-2. Crear una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit de tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abrir un Pull Request
-
-## 📝 Notas de Desarrollo
-
-- El sistema utiliza sesiones PHP para gestionar el carrito y autenticación
-- Las imágenes de películas se almacenan como URLs externas
-- El carrusel se actualiza automáticamente con las películas que tienen imagen de portada
-- El stock se actualiza en tiempo real con cada compra
-
-## 🐛 Problemas Conocidos
-
-Si encuentras algún problema, por favor abre un issue en GitHub con:
-- Descripción detallada del problema
-- Pasos para reproducir
-- Capturas de pantalla (si aplica)
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
-
-## 👨‍💻 Autor
-
-**Javier**
-
-## 🙏 Agradecimientos
-
-- Boxicons por los iconos
-- The Movie Database (TMDB) por las imágenes de películas
-- Comunidad de PHP por el soporte
-
----
-
-⭐ Si este proyecto te ha sido útil, considera darle una estrella en GitHub
-
-📧 Para consultas o sugerencias, abre un issue en el repositorio
