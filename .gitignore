@@ -1,0 +1,50 @@
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# PHP
+*.log
+*.cache
+
+# Configuración de base de datos (descomentar si no quieres subir credenciales)
+# config/conexion.php
+
+# Archivos de usuario subidos (si aplica)
+uploads/
+temp/
+
+# Node modules (si usas npm)
+node_modules/
+package-lock.json
+
+# Composer
+vendor/
+composer.lock
+
+# Archivos de configuración local
+.env
+.env.local
+.env.*.local
+
+# Backups
+*.bak
+*.backup
+backup/
+
+# Archivos temporales
+tmp/
+*.tmp
